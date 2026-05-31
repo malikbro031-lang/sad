@@ -1,0 +1,6 @@
+{
+  "name": "Bolna AAC",
+  "description": "An intuitive AAC communication application for illiterate, non-verbal, and speech-impaired individuals using visual cards that talk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
